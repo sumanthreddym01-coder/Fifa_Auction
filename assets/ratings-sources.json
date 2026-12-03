@@ -1,0 +1,137 @@
+{
+  "edition": "EA SPORTS FC 27",
+  "capturedAt": "2026-11-18T00:05:44.574Z",
+  "source": "https://www.ea.com/games/ea-sports-fc/ratings",
+  "ratingType": "Official published Ultimate Team launch-item ratings; not live-form or career-mode updates.",
+  "selection": "Top 20 men's players per official primary position, selected in EA's published overall-rating order. One entry per player.",
+  "grouping": "LM and RM count under FWD for this auction. Alternate positions are informational and do not change the fixed auction group.",
+  "count": 240,
+  "positions": [
+    {
+      "primaryPosition": "GK",
+      "group": "GK",
+      "url": "https://www.ea.com/games/ea-sports-fc/ratings?position=0&gender=0",
+      "available": 1971,
+      "selected": 20
+    },
+    {
+      "primaryPosition": "CB",
+      "group": "DEF",
+      "url": "https://www.ea.com/games/ea-sports-fc/ratings?position=5&gender=0",
+      "available": 3256,
+      "selected": 20
+    },
+    {
+      "primaryPosition": "LB",
+      "group": "DEF",
+      "url": "https://www.ea.com/games/ea-sports-fc/ratings?position=7&gender=0",
+      "available": 1289,
+      "selected": 20
+    },
+    {
+      "primaryPosition": "RB",
+      "group": "DEF",
+      "url": "https://www.ea.com/games/ea-sports-fc/ratings?position=3&gender=0",
+      "available": 1375,
+      "selected": 20
+    },
+    {
+      "primaryPosition": "CDM",
+      "group": "MID",
+      "url": "https://www.ea.com/games/ea-sports-fc/ratings?position=10&gender=0",
+      "available": 1456,
+      "selected": 20
+    },
+    {
+      "primaryPosition": "CM",
+      "group": "MID",
+      "url": "https://www.ea.com/games/ea-sports-fc/ratings?position=14&gender=0",
+      "available": 2095,
+      "selected": 20
+    },
+    {
+      "primaryPosition": "CAM",
+      "group": "MID",
+      "url": "https://www.ea.com/games/ea-sports-fc/ratings?position=18&gender=0",
+      "available": 1068,
+      "selected": 20
+    },
+    {
+      "primaryPosition": "ST",
+      "group": "FWD",
+      "url": "https://www.ea.com/games/ea-sports-fc/ratings?position=25&gender=0",
+      "available": 2418,
+      "selected": 20
+    },
+    {
+      "primaryPosition": "LW",
+      "group": "FWD",
+      "url": "https://www.ea.com/games/ea-sports-fc/ratings?position=27&gender=0",
+      "available": 455,
+      "selected": 20
+    },
+    {
+      "primaryPosition": "RW",
+      "group": "FWD",
+      "url": "https://www.ea.com/games/ea-sports-fc/ratings?position=23&gender=0",
+      "available": 450,
+      "selected": 20
+    },
+    {
+      "primaryPosition": "LM",
+      "group": "FWD",
+      "url": "https://www.ea.com/games/ea-sports-fc/ratings?position=16&gender=0",
+      "available": 1042,
+      "selected": 20
+    },
+    {
+      "primaryPosition": "RM",
+      "group": "FWD",
+      "url": "https://www.ea.com/games/ea-sports-fc/ratings?position=12&gender=0",
+      "available": 974,
+      "selected": 20
+    }
+  ],
+  "availablePrimaryPositions": [
+    "GK",
+    "CB",
+    "LB",
+    "RB",
+    "CDM",
+    "CM",
+    "CAM",
+    "ST",
+    "LW",
+    "RW",
+    "LM",
+    "RM"
+  ],
+  "unavailablePrimaryPositions": [
+    "CF",
+    "LWB",
+    "RWB"
+  ],
+  "note": "The current official database does not list CF, LWB or RWB as primary-position filters; no positions or ratings were fabricated.",
+  "unavailablePortraits": [
+    {
+      "player": "De Gea",
+      "eaPlayerId": 193080,
+      "reason": "Official portrait URL returned HTTP 403; use initials."
+    },
+    {
+      "player": "V\u00edctor Mu\u00f1oz",
+      "eaPlayerId": 76042,
+      "reason": "Official portrait URL returned HTTP 403; use initials."
+    },
+    {
+      "player": "Yan Diomande",
+      "eaPlayerId": 78012,
+      "reason": "Official portrait URL returned HTTP 403; use initials."
+    },
+    {
+      "player": "Maximiliano Ara\u00fajo",
+      "eaPlayerId": 254817,
+      "reason": "Official portrait URL returned HTTP 403; use initials."
+    }
+  ]
+}

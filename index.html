@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-animations="on">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1220">
+  <title>Pitchside | Football Auction</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="players.js"></script>
+  <script defer src="player-photos.js"></script>
+  <script defer src="auction-core.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Pitchside home"><span class="brand-icon">P<span>.</span></span><span>PITCHSIDE<small>THE AUCTION ROOM</small></span></a>
+    <nav aria-label="Main navigation">
+      <button data-view="auction" class="nav-button active">Auction room</button>
+      <button data-view="pool" class="nav-button">Player pool</button>
+      <button data-view="squads" class="nav-button">Squads</button>
+      <button data-view="rules" class="nav-button">Rules</button>
+    </nav>
+    <div class="header-actions">
+      <span class="offline"><i></i> OFFLINE READY</span>
+      <button id="animations-button" class="button secondary small" type="button" aria-pressed="true" title="Decorative motion only. Reduced-motion preferences always take priority.">Animations: On</button>
+      <button id="export-button" class="button secondary small">Export auction</button>
+      <label class="button secondary small file-label">Import<input id="import-file" type="file" accept=".json,application/json" hidden></label>
+    </div>
+  </header>
+  <main id="main"></main>
+  <footer><span>PITCHSIDE / YOUR CLUB. YOUR CALL.</span><span id="save-status" role="status">Runs locally. No accounts. No server.</span></footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <dialog id="confirm-dialog">
+    <form method="dialog">
+      <span class="eyebrow">CONFIRM TRANSFER</span>
+      <h2 id="confirm-title"></h2>
+      <p id="confirm-description"></p>
+      <div class="dialog-actions"><button class="button secondary" value="cancel">Cancel</button><button class="button primary" value="confirm">Confirm sale</button></div>
+    </form>
+  </dialog>
+</body>
+</html>
